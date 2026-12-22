@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Charles Dickens</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#5b2438"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M28 50a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#2b1030"/>
+  <path d="M28 60a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#2b1030"/>
+  <path d="M74 50a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#2b1030"/>
+  <path d="M76 60a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#2b1030"/>
+  <path d="M34 40a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#2b1030"/>
+  <path d="M70 40a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#2b1030"/>
+  <path d="M40 56a20 28 0 1 0 40 0a20 28 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M41 42C46 28 66 26 80 38C70 34 56 36 41 42Z" fill="#2b1030"/>
+  <path d="M50 55a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 55a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 50q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.4"/>
+  <path d="M64 50q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.4"/>
+  <path d="M60 58L57 66h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M47 73C52 69 58 70 60 72C62 70 68 69 73 73C68 75 52 75 47 73ZM48 80C54 78 66 78 72 80C72 96 66 106 60 108C54 106 48 96 48 80Z" fill="#2b1030"/>
+</svg>

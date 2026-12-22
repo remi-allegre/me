@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Maxim Gorky</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M48 84h24v14q-12 6 -24 0Z" fill="#2b1030"/>
+  <path d="M41 57a19 28 0 1 0 38 0a19 28 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M39 58C30 36 44 20 60 21C76 20 90 36 81 58C80 46 74 35 60 33C46 35 40 46 39 58Z" fill="#7a4a2e"/>
+  <path d="M42 81C44 70 54 69 60 71C66 69 76 70 78 81C72 79 66 80 60 79C54 80 48 79 42 81Z" fill="#7a4a2e"/>
+  <path d="M50 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 51q5 -4 9 0" fill="none" stroke="#7a4a2e" stroke-width="3"/>
+  <path d="M64 51q5 -4 9 0" fill="none" stroke="#7a4a2e" stroke-width="3"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M50 43h20" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+</svg>

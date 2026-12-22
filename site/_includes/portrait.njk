@@ -1,0 +1,3 @@
+{# The whole drawing, or only the face when small. #}
+{% macro framed(slug, name) %}<img class="framed" src="/portraits/{{ slug }}.svg" alt="{{ name }}" width="120" height="120">{% endmacro %}
+{% macro face(slug) %}<span class="face" aria-hidden="true"><img src="/portraits/{{ slug }}.svg" alt="" width="120" height="120" loading="lazy"></span>{% endmacro %}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Albert Camus</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#8b6b52"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M34 98L48 84L60 104L72 84L86 98L74 116L60 106L46 116Z" fill="#b08d70"/>
+  <path d="M41 57a19 27 0 1 0 38 0a19 27 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M39 54C36 32 50 25 64 26C80 27 84 40 81 54C79 46 76 40 72 38C60 38 50 38 45 41C42 45 41 50 39 54Z" fill="#2b1030"/>
+  <path d="M50 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 49q6 -4 11 0M63 49q5 -4 11 0" fill="none" stroke="#2b1030" stroke-width="3"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 75q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+  <path d="M64 76L80 81" fill="none" stroke="#ffffff" stroke-width="3.4"/>
+  <path d="M79 80.7L82 81.6" fill="none" stroke="#e63b24" stroke-width="3.4"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Åsne Seierstad</title>
+  <path d="M0 0h120v120H0Z" fill="#ffd3bd"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#6f86d6"/>
+  <path d="M36 92C27 38 44 23 60 23C76 23 93 38 84 92C80 96 76 94 74 90L74 68L46 68L46 90C44 94 40 96 36 92Z" fill="#f2c14e"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M41 58a19 26 0 1 0 38 0a19 26 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M39 60C37 38 48 30 60 31C72 30 83 38 81 60C76 54 66 47 61 37C54 48 44 54 39 60Z" fill="#f2c14e"/>
+  <path d="M50 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 53q5 -4 9 0" fill="none" stroke="#a06a1c" stroke-width="2"/>
+  <path d="M64 53q5 -4 9 0" fill="none" stroke="#a06a1c" stroke-width="2"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M53 75q7 5 14 0" fill="none" stroke="#e63b24" stroke-width="2.6"/>
+</svg>

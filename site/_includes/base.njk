@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <link rel="stylesheet" href="/assets/style.css">
+    {%- if script %}
+    <script src="{{ script }}" defer></script>
+    {%- endif %}
+  </head>
+  <body>
+    <header class="top">
+      <a class="name" href="/">{{ site.name }}</a>
+      <nav aria-label="Main">
+        {%- for item in site.menu %}
+        <a href="{{ item.url }}"{% if item.url == page.url or (item.url != "/" and item.url in page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- endfor %}
+      </nav>
+    </header>
+    {{ content | safe }}
+  </body>
+</html>

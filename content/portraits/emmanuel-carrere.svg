@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Emmanuel Carrère</title>
+  <path d="M0 0h120v120H0Z" fill="#ffd3bd"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M41 58a19 28 0 1 0 38 0a19 28 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M39 55C35 33 49 25 62 26C78 25 85 38 81 55C79 47 77 42 73 40C62 38 50 38 46 41C42 45 41 50 39 55Z" fill="#a9a3b0"/>
+  <path d="M51 44h18" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+  <path d="M49 68q-3 4 -2 9M71 68q3 4 2 9" fill="none" stroke="#c97f6b" stroke-width="1.5"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 52q5 -4 9 0" fill="none" stroke="#7b7484" stroke-width="2.6"/>
+  <path d="M64 52q5 -4 9 0" fill="none" stroke="#7b7484" stroke-width="2.6"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 77q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>

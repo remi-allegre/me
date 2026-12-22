@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Varlam Shalamov</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#4f4a68"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M42 59a18 29 0 1 0 36 0a18 29 0 1 0 -36 0Z" fill="#ffb79e"/>
+  <path d="M39 56C35 34 48 24 60 24C72 24 85 34 81 56C80 46 74 37 60 36C46 37 40 46 39 56Z" fill="#a9a3b0"/>
+  <path d="M51 44h18" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+  <path d="M49 68q-3 4 -2 9M71 68q3 4 2 9" fill="none" stroke="#c97f6b" stroke-width="1.5"/>
+  <path d="M52 40h16" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+  <path d="M46 64q4 3 8 0M66 64q4 3 8 0" fill="none" stroke="#c97f6b" stroke-width="1.3"/>
+  <path d="M50 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M44 52q6 -3 11 0M65 52q5 -3 11 0" fill="none" stroke="#5b5363" stroke-width="3.2"/>
+  <path d="M60 58L57 70h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M53 80q7 -3 14 0" fill="none" stroke="#2b1030" stroke-width="2.4"/>
+</svg>

@@ -1,0 +1,34 @@
+# {fjord}, {trail}, {book}, {pawn}, {piano} and {wine} are the small drawings in site/icons/.
+# The other names in braces are computed from the books and races.
+title: Hi, I’m Remi Knudsen Allegre.
+intro: |
+  I grew up on the French Riviera and moved to Trondheim, Norway {fjord} after my Engineering studies in Toulouse.
+
+  I run far and mostly on [trails](https://www.strava.com/athletes/iamreal) {trail}, I compete in [Ultra races](/races/), I try to [read](/books/) every day {book} and I play badly both [chess](https://www.chess.com/member/reknal) {pawn} and piano {piano}. I am a wine enthusiast {wine}, I speak four languages and I am a nerd for business software.
+
+work:
+  text: Lead Product Engineer at Heimstaden, building a Property Management Platform. Before that, ten years at SalesScreen, from the founding team on.
+  links:
+    - { label: See my CV, url: /cv/ }
+  # The bar next to the text. No "to" means it is the current job; "label" is shown under the bar.
+  timeline:
+    - { company: Vizrt, from: 2008-10, to: 2012-03, label: "Vizrt, 2008" }
+    - { company: Florett Technologies, from: 2012-03, to: 2013-03 }
+    - { company: SalesScreen, from: 2013-04, to: 2023-10, label: SalesScreen }
+    - { company: Heimstaden, from: 2023-10, label: Heimstaden }
+
+running:
+  text: "{raceCount} races since {firstRaceYear}, from {shortestRace} km to {longestRace} km. The last one was {lastRace}, {lastRaceDate}."
+  links:
+    - { label: See my races, url: /races/ }
+
+reading:
+  text: "{yearBookCount} books read in {lastBookYear}, {bookCount} since {firstBookYear}, in {bookLanguages}."
+  links:
+    - { label: See the shelf, url: /books/ }
+    - { label: Meet the authors, url: /books/by-author/ }
+  # Portraits shown next to the small shelf.
+  authors: [Leo Tolstoy, Svetlana Alexievich, Alexander Pushkin]
+
+contact:
+  text: The easiest way to reach me is by email.

@@ -1,0 +1,5 @@
+# The first one is shown in large on the home page.
+- { label: Email, text: real@hey.com, url: "mailto:real@hey.com" }
+- { label: Strava, text: strava.com/athletes/iamreal, url: "https://www.strava.com/athletes/iamreal" }
+- { label: LinkedIn, text: linkedin.com/in/real, url: "https://www.linkedin.com/in/real/" }
+- { label: Writing, text: world.hey.com/real, url: "https://world.hey.com/real" }

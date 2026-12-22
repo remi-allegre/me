@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Alexander Pushkin</title>
+  <path d="M0 0h120v120H0Z" fill="#ffc4cf"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M44 88L60 98L76 88L78 100L60 112L42 100Z" fill="#ffffff"/>
+  <path d="M30 42a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z" fill="#2b1030"/>
+  <path d="M37 32a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#2b1030"/>
+  <path d="M48 28a12 12 0 1 0 24 0a12 12 0 1 0 -24 0Z" fill="#2b1030"/>
+  <path d="M61 32a11 11 0 1 0 22 0a11 11 0 1 0 -22 0Z" fill="#2b1030"/>
+  <path d="M71 42a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z" fill="#2b1030"/>
+  <path d="M30 54a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#2b1030"/>
+  <path d="M77 54a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z" fill="#2b1030"/>
+  <path d="M40 58a20 27 0 1 0 40 0a20 27 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M40 38a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#2b1030"/>
+  <path d="M50 35a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#2b1030"/>
+  <path d="M60 36a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#2b1030"/>
+  <path d="M69 40a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#2b1030"/>
+  <path d="M38 52C36 72 40 82 48 86C48 78 44 70 43 58ZM82 52C84 72 80 82 72 86C72 78 76 70 77 58Z" fill="#2b1030"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 52q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+  <path d="M64 52q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 76q6 4 12 0" fill="none" stroke="#e63b24" stroke-width="3"/>
+</svg>

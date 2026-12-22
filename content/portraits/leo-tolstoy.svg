@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Leo Tolstoy</title>
+  <path d="M0 0h120v120H0Z" fill="#ffc4cf"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M36 52C30 66 34 80 40 84L80 84C86 80 90 66 84 52C82 30 38 30 36 52Z" fill="#ffffff"/>
+  <path d="M40 54a20 28 0 1 0 40 0a20 28 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M38 62C34 92 44 116 60 119C76 116 86 92 82 62C79 72 72 72 60 71C48 72 41 72 38 62Z" fill="#ffffff"/>
+  <path d="M50 54a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 54a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M44 49q7 -5 13 1" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <path d="M63 50q6 -6 13 -1" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <path d="M60 56L57 66h6" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M49 74q11 -7 22 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M52 88q2 12 6 20M68 88q-1 10 -4 18" fill="none" stroke="#2b1030" stroke-width="1.6"/>
+</svg>
