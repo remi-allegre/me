@@ -35,7 +35,7 @@ layout: base.njk
           {%- for race in d.races | reverse %}<span class="{% if race.longest %}longest{% elif not race.km %}unknown{% endif %}" style="height: {% if race.km %}{{ race.share }}%{% else %}8px{% endif %}"></span>{% endfor -%}
         </div>
         <div class="legend"><span>{{ d.facts.firstRaceYear }}</span>
-          {%- for race in d.races %}{% if race.longest and loop.index0 > 0 and loop.index < d.races.length %}<span>{{ race.distanceLabel }} in {{ race.date | truncate(4, true, "") }}</span>{% endif %}{% endfor -%}
+          {%- set record = d.races | findLongest %}{% if record %}<span>{{ record.distanceLabel }} in {{ record.date | truncate(4, true, "") }}</span>{% endif %}
           <span>{{ d.races[0].date | truncate(4, true, "") }}</span></div>
       </div>
     </section>

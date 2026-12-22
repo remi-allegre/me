@@ -4,7 +4,7 @@ import markdownIt from "markdown-it";
 import * as yaml from "js-yaml";
 import { checkContent, groupBooks, parseCsv, slugify } from "./lib/content.js";
 import { fill, homeFacts, timeline } from "./lib/home.js";
-import { describeRaces } from "./lib/races.js";
+import { describeRaces, firstLongest } from "./lib/races.js";
 import { initials, spine } from "./lib/shelf.js";
 
 const markdown = markdownIt();
@@ -50,6 +50,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("fill", fill);
   eleventyConfig.addFilter("slugify", slugify);
   eleventyConfig.addFilter("hasPortrait", hasPortrait);
+  eleventyConfig.addFilter("findLongest", firstLongest);
   eleventyConfig.addFilter("timeline", (jobs) => timeline(jobs));
 
   eleventyConfig.addPassthroughCopy({

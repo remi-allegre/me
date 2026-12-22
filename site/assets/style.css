@@ -191,8 +191,8 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
 
 /* Races */
 .race {
-  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.4fr) 190px 80px minmax(0, .55fr);
-  gap: 14px 40px; align-items: center; padding: 14px 0; border-top: 1px solid var(--ink); text-decoration: none;
+  display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.4fr) 190px 88px 116px;
+  gap: 14px clamp(20px, 3vw, 40px); align-items: center; padding: 14px 0; border-top: 1px solid var(--ink); text-decoration: none;
 }
 a.race:hover strong { text-decoration: underline; }
 .distance { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
@@ -204,14 +204,17 @@ a.race:hover strong { text-decoration: underline; }
 .time { font-weight: 600; font-variant-numeric: tabular-nums; }
 .race time { text-align: right; white-space: nowrap; }
 
-@media (max-width: 760px) {
-  .block, .line, .list section { grid-template-columns: minmax(0, 1fr); }
-  .end { text-align: left; }
+/* The race list needs more room than the rest. */
+@media (max-width: 960px) {
   .race { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
   .race .distance { grid-row: 2; grid-column: 1 / -1; }
   .race .kind { grid-row: 3; grid-column: 1; }
   .race .time { grid-row: 1; grid-column: 2; text-align: right; }
   .race time { grid-row: 3; grid-column: 2; }
+}
+@media (max-width: 760px) {
+  .block, .line, .list section { grid-template-columns: minmax(0, 1fr); }
+  .end { text-align: left; }
 }
 @media (prefers-reduced-motion: reduce) {
   .spine { transition: none; }

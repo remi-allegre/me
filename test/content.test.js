@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { checkContent, groupBooks, slugify } from "../lib/content.js";
 import { fill, homeFacts, timeline } from "../lib/home.js";
-import { describeRaces } from "../lib/races.js";
+import { describeRaces, firstLongest } from "../lib/races.js";
 
 const authors = [
   { name: "Leo Tolstoy", sort_name: "Tolstoy" },
@@ -49,6 +49,13 @@ test("describes races and computes the home page numbers", () => {
     "2, 2014, 21.1-80, 1 in 2024, English and French",
   );
   assert.throws(() => fill("{nope}", facts), /unknown name/);
+});
+
+test("marks the longest distance once", () => {
+  const run = (date, distance) => race({ date, distance });
+  const longest = (...runs) => firstLongest(describeRaces(runs))?.date;
+  assert.equal(longest(run("2020-01-01", "20K"), run("2021-01-01", "80K"), run("2022-01-01", "80K"), run("2023-01-01", "50K")), "2021-01-01");
+  assert.equal(longest(run("2020-01-01", "20K"), run("2021-01-01", "80K")), undefined);
 });
 
 test("makes the current job grow", () => {
