@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Torbjørn Røe Isaksen</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2f3350"/>
+  <path d="M46 88L60 116L74 88L80 94L62 120L40 94Z" fill="#f3efe6"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M60 98V120" fill="none" stroke="#1f2238" stroke-width="5"/>
+  <path d="M40 58a20 28 0 1 0 40 0a20 28 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M40 62C40 84 50 90 60 90C70 90 80 84 80 62C78 71 74 73 68 72C63 70 57 70 52 72C46 73 42 71 40 62Z" fill="#b9804a"/>
+  <path d="M39 55C35 33 47 24 62 25C78 24 86 38 81 55C79 48 77 44 74 41L68 43L63 39L56 43L50 39C44 43 42 48 39 55Z" fill="#b9804a"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 52q5 -4 9 0" fill="none" stroke="#8f5f33" stroke-width="2.4"/>
+  <path d="M64 52q5 -4 9 0" fill="none" stroke="#8f5f33" stroke-width="2.4"/>
+  <path d="M60 58L57 66h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 78q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>
