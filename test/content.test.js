@@ -9,6 +9,9 @@ const authors = [
 const book = (changes) => ({
   title: "Hadji Murat", author: "Leo Tolstoy", language: "English", year: "2024", ...changes,
 });
+const race = (changes) => ({
+  name: "Ecotrail", date: "2023-05-20", type: "trail", elevation_m: "2061", ...changes,
+});
 const books = [
   book({ title: "War and Peace", year: "2022" }),
   book(),
@@ -24,7 +27,7 @@ test("groups books by year, author and language", () => {
 });
 
 test("accepts valid content", () => {
-  checkContent({ books, authors, races: [{ name: "Ecotrail", date: "2023-05-20" }] });
+  checkContent({ books, authors, races: [race()] });
 });
 
 test("reports every content mistake", () => {
@@ -33,8 +36,10 @@ test("reports every content mistake", () => {
   assert.throws(check({ books: [book({ language: "Englsh" })] }), /unknown language/);
   assert.throws(check({ books: [book({ year: "" })] }), /invalid year/);
   assert.throws(check({ books: [book(), book()] }), /listed twice/);
-  assert.throws(check({ races: [{ name: "Ecotrail", date: "2023-02-30" }] }), /invalid date/);
-  assert.throws(check({ races: [{ name: "Ecotrail", date: "2023-05-20", strava: "x" }] }), /invalid Strava/);
+  assert.throws(check({ races: [race({ date: "2023-02-30" })] }), /invalid date/);
+  assert.throws(check({ races: [race({ strava: "x" })] }), /invalid Strava/);
+  assert.throws(check({ races: [race({ type: "track" })] }), /road or trail/);
+  assert.throws(check({ races: [race({ elevation_m: "2061 m" })] }), /invalid elevation/);
 });
 
 test("makes slugs for portraits", () => {

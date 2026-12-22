@@ -7,8 +7,9 @@ permalink: /races/
 <ul>
   {%- for race in races | sort(true, false, "date") %}
   <li>{% if race.strava %}<a href="{{ race.strava }}">{{ race.name }}</a>{% else %}{{ race.name }}{% endif %}
-    · <time datetime="{{ race.date }}">{{ race.date | longDate }}</time>
+    · <time datetime="{{ race.date }}">{{ race.date | longDate }}</time> · {{ race.type | capitalize }}
     {%- if race.distance %} · {{ race.distance }}{% endif %}
+    {%- if race.type == "trail" and race.elevation_m %} · {{ race.elevation_m }} m elevation gain{% endif %}
     {%- if race.time %} · {{ race.time }}{% endif %}
     {%- if race.location %} · {{ race.location }}{% endif %}</li>
   {%- endfor %}

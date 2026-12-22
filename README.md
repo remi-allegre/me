@@ -9,13 +9,13 @@ My personal website: a static site built with [Eleventy](https://www.11ty.dev/).
 | Books read | `content/books.csv`: one line per book (title, author, language, year) |
 | Authors | `content/authors.csv`: one line per author, with the name used for sorting |
 | Author portraits | `content/portraits/`: for example `leo-tolstoy.svg` |
-| Races | `content/races.csv` |
+| Races | `content/races.csv`: one line per race, with its type (`road` or `trail`). For trail races, `elevation_m` is the total elevation gain in metres recorded on Strava |
 | Home page text | `content/home.md` |
 | CV | `content/cv.yaml` |
 | Contact links | `content/contact.yaml` |
 | Menu and site name | `content/site.yaml` |
 
-A book by a new author needs a line in both `books.csv` and `authors.csv`. The build fails with a clear message if an author is unknown, a language is misspelled, a year or date is invalid, or a book is listed twice.
+A book by a new author needs a line in both `books.csv` and `authors.csv`. The build fails with a clear message if an author is unknown, a language is misspelled, a year or date is invalid, a race is neither road nor trail, or a book is listed twice.
 
 ## Pages
 
