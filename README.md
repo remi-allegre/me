@@ -9,7 +9,7 @@ My personal website: a static site built with [Eleventy](https://www.11ty.dev/).
 | Books read | `content/books.csv`: one line per book (title, author, language, year) |
 | Authors | `content/authors.csv`: one line per author, with the name used for sorting |
 | Author portraits | `content/portraits/`: for example `leo-tolstoy.svg` |
-| Races | `content/races.csv`: one line per race, with its type (`road` or `trail`). For trail races, `elevation_m` is the total elevation gain in metres recorded on Strava |
+| Races | `content/races.csv`: one line per race, with its type (`road` or `trail`). For trail races, `elevation_m` is the total elevation gain in metres recorded on Strava. `time` is the finish time, as `h:mm:ss` |
 | Home page text | `content/home.md` |
 | CV | `content/cv.yaml` |
 | Contact links | `content/contact.yaml` |

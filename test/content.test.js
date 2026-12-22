@@ -40,6 +40,7 @@ test("reports every content mistake", () => {
   assert.throws(check({ races: [race({ strava: "x" })] }), /invalid Strava/);
   assert.throws(check({ races: [race({ type: "track" })] }), /road or trail/);
   assert.throws(check({ races: [race({ elevation_m: "2061 m" })] }), /invalid elevation/);
+  assert.throws(check({ races: [race({ time: "4h46" })] }), /invalid time/);
 });
 
 test("makes slugs for portraits", () => {
