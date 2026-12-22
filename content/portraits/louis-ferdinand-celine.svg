@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Louis-Ferdinand Céline</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#6d6250"/>
+  <path d="M40 92Q60 108 80 92L84 104Q60 118 36 104Z" fill="#c9b98f"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M42 59a18 29 0 1 0 36 0a18 29 0 1 0 -36 0Z" fill="#ffb79e"/>
+  <path d="M40 56C32 40 38 28 46 31C46 22 58 22 62 27C70 20 82 28 80 36C88 42 84 50 80 56C79 48 76 43 71 42C62 44 52 40 48 42C43 46 42 50 40 56Z" fill="#6b6070"/>
+  <path d="M51 44h18" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+  <path d="M49 68q-3 4 -2 9M71 68q3 4 2 9" fill="none" stroke="#c97f6b" stroke-width="1.5"/>
+  <path d="M50 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M45 50q6 -2 10 2M65 52q4 -4 10 -2" fill="none" stroke="#2b1030" stroke-width="2.6"/>
+  <path d="M60 58L57 69h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 79q6 -2 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>

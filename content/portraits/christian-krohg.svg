@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Christian Krohg</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#5b4a63"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M36 58a24 28 0 1 0 48 0a24 28 0 1 0 -48 0Z" fill="#ffb79e"/>
+  <path d="M39 60C33 44 40 31 51 28C46 36 45 46 43 58ZM81 60C87 44 80 31 69 28C74 36 75 46 77 58ZM43 42C45 25 75 25 77 42C71 33 49 33 43 42Z" fill="#a9a3b0"/>
+  <path d="M35 60C38 74 46 70 60 70C74 70 82 74 85 60C92 92 80 116 60 118C40 116 28 92 35 60Z" fill="#d6d1dc"/>
+  <path d="M45 77C52.5 70 58 72 60 73C62 72 67.5 70 75 77C67.5 78 52.5 78 45 77Z" fill="#ffffff"/>
+  <path d="M54 81h12" fill="none" stroke="#8b8494" stroke-width="2.2"/>
+  <path d="M49 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 51q5 -4 9 0" fill="none" stroke="#a9a3b0" stroke-width="3.2"/>
+  <path d="M65 51q5 -4 9 0" fill="none" stroke="#a9a3b0" stroke-width="3.2"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+</svg>

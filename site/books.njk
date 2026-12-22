@@ -42,8 +42,13 @@ permalink: "{{ view.url }}"
     {%- for group in d.views[view.field] %}
     {%- set drawn = view.field == "author" and group.slug | hasPortrait %}
     <section data-group>
-      <h2{% if view.field == "author" %} style="max-width: max(120px, {{ group.books.length * 46 + (112 if drawn else 0) }}px)"{% endif %}>{{ group.name }} <span data-count{% if view.field == "author" and group.books.length == 1 %} hidden{% endif %}>{{ group.books.length }}</span></h2>
+      {%- if view.field == "author" %}
+      <h2 style="max-width: max(120px, {{ group.books.length * 46 + (112 if drawn else 0) }}px)">{{ group.name }} <span data-count{% if group.books.length == 1 %} hidden{% endif %}>{{ group.books.length }}</span></h2>
+      {%- endif %}
       <div class="spines">
+        {%- if view.field != "author" %}
+        <h2>{{ group.name }} <span data-count>{{ group.books.length }}</span></h2>
+        {%- endif %}
         {%- if drawn %}<span class="board">{{ portrait.framed(group.slug, "") }}</span>{% endif %}
         {%- for book in group.books %}
         <span class="board" data-language="{{ book.language }}"><button type="button" class="spine {{ book.language | lower }}{% if book.portrait %} has-face{% endif %}" aria-label="{{ book.title }}, {{ book.author }}" data-title="{{ book.title }}" data-about="{{ book.author }}, read in {{ book.language }}, {{ book.year }}" style="--w: {{ book.spine.width }}px; --h: {{ book.spine.height }}px; --band: {{ book.spine.band }}px"><span class="title">{{ book.title | replace("’", "'") }}</span>{% if book.portrait %}{{ portrait.face(book.authorSlug) }}{% endif %}</button></span>

@@ -146,14 +146,20 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
 .books h2 span { font-weight: 400; color: #5a5c66; }
 
 .shelf { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px 28px; }
-.shelf section { width: 100%; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: flex-end; }
-.shelf h2 { width: 160px; font-size: 32px; line-height: 1; font-weight: 600; }
-.spines { flex: 1 1 280px; display: flex; flex-wrap: wrap; align-items: flex-end; row-gap: 22px; }
+.shelf section { width: 100%; }
+/* The label sits beside the first shelf. The next ones start at the same place, with nothing beside them. */
+.spines { display: flex; flex-wrap: wrap; align-items: flex-end; row-gap: 22px; padding-left: 192px; }
+.shelf h2 { width: 160px; margin: 0 32px 0 -192px; font-size: 26px; line-height: 1; font-weight: 600; white-space: nowrap; }
 .board { display: block; flex: none; border-bottom: 8px solid var(--ink); }
 .board .framed { width: 104px; margin-right: 8px; }
-.by-author .shelf section { width: auto; min-width: 112px; max-width: 100%; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 0; }
-.by-author .shelf h2 { width: auto; margin-top: 10px; min-height: 68px; font-size: 18px; line-height: 1.25; }
-.by-author .spines { flex: none; }
+.by-author .shelf section {
+  width: auto; min-width: 112px; max-width: 100%;
+  display: flex; flex-direction: column-reverse; align-items: flex-start;
+}
+.by-author .spines { padding-left: 0; }
+.by-author .shelf h2 {
+  width: auto; margin: 10px 0 0; min-height: 68px; font-size: 18px; line-height: 1.25; white-space: normal;
+}
 
 .spine {
   position: relative; display: block; overflow: hidden; margin-right: 2px;
@@ -213,6 +219,8 @@ a.race:hover strong { text-decoration: underline; }
   .race time { grid-row: 3; grid-column: 2; }
 }
 @media (max-width: 760px) {
+  .spines { padding-left: 0; }
+  .shelf h2 { width: 100%; margin: 0; }
   .block, .line, .list section { grid-template-columns: minmax(0, 1fr); }
   .end { text-align: left; }
 }

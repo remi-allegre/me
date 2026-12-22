@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Mikhail Bulgakov</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M60 101L46 94V108ZM60 101L74 94V108Z" fill="#e63b24"/>
+  <path d="M42 58a18 28 0 1 0 36 0a18 28 0 1 0 -36 0Z" fill="#ffb79e"/>
+  <path d="M41 54C37 34 49 25 60 25C73 25 83 34 79 54C78 44 74 37 64 34C56 34 46 38 41 54Z" fill="#c98f4a"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 51q5 -4 9 0" fill="none" stroke="#8a5a2c" stroke-width="2.4"/>
+  <path d="M64 51q5 -4 9 0" fill="none" stroke="#8a5a2c" stroke-width="2.4"/>
+  <path d="M61 57a7.5 7.5 0 1 0 15 0a7.5 7.5 0 1 0 -15 0Z" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M76 58q4 18 -2 38" fill="none" stroke="#2b1030" stroke-width="1.2"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 77q6 1 12 -1" fill="none" stroke="#2b1030" stroke-width="2.4"/>
+</svg>

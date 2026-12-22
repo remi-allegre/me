@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Jonathan Haidt</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#4a5a80"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M41 58a19 27 0 1 0 38 0a19 27 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M39 55C35 33 49 25 62 26C78 25 85 38 81 55C79 47 77 42 73 40C62 38 50 38 46 41C42 45 41 50 39 55Z" fill="#6b6070"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 52q5 -4 9 0" fill="none" stroke="#4d4452" stroke-width="2.4"/>
+  <path d="M64 52q5 -4 9 0" fill="none" stroke="#4d4452" stroke-width="2.4"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M53 76q7 5 14 0" fill="none" stroke="#2b1030" stroke-width="2.6"/>
+</svg>
