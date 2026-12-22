@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Jan Valtin</title>
+  <path d="M0 0h120v120H0Z" fill="#ffd3bd"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#6d5c62"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M56 101h8l3 20h-14Z" fill="#2b1030"/>
+  <path d="M40 48C42 30 78 30 80 48L80 68C78 82 68 88 60 88C52 88 42 82 40 68Z" fill="#ffb79e"/>
+  <path d="M39 54C35 34 46 26 52 27C56 22 64 23 67 26C76 24 85 38 81 54C79 46 77 42 73 39C66 41 62 37 57 39C50 38 42 44 39 54Z" fill="#4a2c2a"/>
+  <path d="M49 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 50q6 -3 11 1M63 51q5 -4 11 -1" fill="none" stroke="#4a2c2a" stroke-width="3.2"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 77q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>

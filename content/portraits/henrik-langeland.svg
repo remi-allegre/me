@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Henrik Langeland</title>
+  <path d="M0 0h120v120H0Z" fill="#ffd3bd"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#5b2438"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M40 58a20 27 0 1 0 40 0a20 27 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M39 54C36 40 42 32 46 31L49 25L54 28L59 22L64 27L70 24L73 30L79 33C83 40 83 48 81 54C79 47 77 43 73 40L66 42L60 39L53 42L47 40C43 45 41 49 39 54Z" fill="#c98f4a"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 52q5 -4 9 0" fill="none" stroke="#8a5a2c" stroke-width="2.4"/>
+  <path d="M64 52q5 -4 9 0" fill="none" stroke="#8a5a2c" stroke-width="2.4"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M52 74q8 9 16 0Z" fill="#ffffff"/>
+  <path d="M52 74q8 9 16 0Z" fill="none" stroke="#2b1030" stroke-width="1.8"/>
+</svg>

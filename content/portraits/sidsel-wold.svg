@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Sidsel Wold</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#c98f4a"/>
+  <path d="M29 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M25 56a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M26 69a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M32 81a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#4a2c2a"/>
+  <path d="M73 44a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M77 56a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M76 69a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M72 81a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#4a2c2a"/>
+  <path d="M40 33a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z" fill="#4a2c2a"/>
+  <path d="M52 30a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z" fill="#4a2c2a"/>
+  <path d="M63 34a10 10 0 1 0 20 0a10 10 0 1 0 -20 0Z" fill="#4a2c2a"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M41 58a19 26 0 1 0 38 0a19 26 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M40 58C37 40 48 31 62 31C75 32 83 42 80 58C77 50 70 44 64 38C57 46 47 48 40 58Z" fill="#4a2c2a"/>
+  <path d="M42 88Q60 102 78 88L84 102Q60 118 36 102Z" fill="#e63b24"/>
+  <path d="M44 97l6 6M54 102l5 6M66 102l-4 7M76 96l-5 7" fill="none" stroke="#f2c14e" stroke-width="3"/>
+  <path d="M50 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 52q5 -4 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.4"/>
+  <path d="M64 52q5 -4 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.4"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M53 75q7 5 14 0" fill="none" stroke="#e63b24" stroke-width="2.6"/>
+</svg>

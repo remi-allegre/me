@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Benjamín Labatut</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#4a5a80"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M31 48a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#4a2c2a"/>
+  <path d="M35 37a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M45 30a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M57 29a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M67 36a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z" fill="#4a2c2a"/>
+  <path d="M73 47a8 8 0 1 0 16 0a8 8 0 1 0 -16 0Z" fill="#4a2c2a"/>
+  <path d="M31 57a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#4a2c2a"/>
+  <path d="M77 57a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#4a2c2a"/>
+  <path d="M40 59a20 27 0 1 0 40 0a20 27 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M41 41a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#4a2c2a"/>
+  <path d="M51 37a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#4a2c2a"/>
+  <path d="M61 38a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z" fill="#4a2c2a"/>
+  <path d="M70 43a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#4a2c2a"/>
+  <path d="M50 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 53q5 -4 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.8"/>
+  <path d="M64 53q5 -4 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.8"/>
+  <path d="M60 58L57 69h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 77q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>

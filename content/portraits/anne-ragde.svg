@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Anne Ragde</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#5d6b4f"/>
+  <path d="M34 66C28 34 44 23 60 23C78 23 92 36 86 66L80 78L74 70L46 70L40 78Z" fill="#2b1030"/>
+  <path d="M38 58a22 26 0 1 0 44 0a22 26 0 1 0 -44 0Z" fill="#ffb79e"/>
+  <path d="M37 58C36 38 48 30 62 31C76 31 84 42 83 58L78 47L74 53L69 45L63 51L57 44L51 51L46 46L42 54Z" fill="#2b1030"/>
+  <path d="M38 90Q60 104 82 90L86 104Q60 118 34 104Z" fill="#c3cfa6"/>
+  <path d="M46 98h2M56 103h2M66 101h2M75 97h2M51 107h2M71 107h2" fill="none" stroke="#5d6b4f" stroke-width="3"/>
+  <path d="M49 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 53q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M65 53q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M53 75q7 5 14 0" fill="none" stroke="#e63b24" stroke-width="2.6"/>
+</svg>
