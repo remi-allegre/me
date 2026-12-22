@@ -55,11 +55,18 @@ jobs:
       Product development, design, marketing and sales for our product line which includes ITsquare (B2B tender portal for IT-services w/ 60+ suppliers) & MindTheMoose (B2C price comparator for physical retail stores - Subsidized by Innovation Norway).
   - role: "Support & Installation Manager"
     company: "Vizrt"
-    start: "Oct '08"
+    start: "Sep '10"
     end: "Feb '12"
     location: "Trondheim, Norway [On Site]"
     description: |
-      Leader for the global support & installation team for the Mobile & Online Video Product Line. Direct manager for a globally distributed team of 4 engineers. Installation, testing, monitoring, maintenance and support of mobile TV platforms for some of the largest broadcasters worldwide (e.g. CNN & AlJazeera). Promoted from Support & Installation Engineer in Sept '10 following Adactus’ acquisition by Vizrt.
+      Leader for the global support & installation team for the Mobile & Online Video Product Line. Direct manager for a globally distributed team of 4 engineers. Promoted from Support & Installation Engineer following Adactus’ acquisition by Vizrt.
+  - role: "Support & Installation Engineer"
+    company: "Adactus"
+    start: "Oct '08"
+    end: "Aug '10"
+    location: "Trondheim, Norway [On Site]"
+    description: |
+      Installation, testing, monitoring, maintenance and support of mobile TV platforms for some of the largest broadcasters worldwide (e.g. CNN & AlJazeera).
 
 skills:
   - label: "Product"

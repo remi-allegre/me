@@ -14,7 +14,8 @@ work:
     - { label: See my CV, url: /cv/ }
   # The bar next to the text. No "to" means it is the current job; "label" is shown under the bar.
   timeline:
-    - { company: Vizrt, from: 2008-10, to: 2012-03, label: "Vizrt, 2008" }
+    - { company: Adactus, from: 2008-10, to: 2010-09, label: "Adactus, 2008" }
+    - { company: Vizrt, from: 2010-09, to: 2012-03 }
     - { company: Florett Technologies, from: 2012-03, to: 2013-03 }
     - { company: SalesScreen, from: 2013-04, to: 2023-10, label: SalesScreen }
     - { company: Heimstaden, from: 2023-10, to: 2026-05, label: Heimstaden }
