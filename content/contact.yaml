@@ -1,3 +1,5 @@
+- label: real@hey.com
+  url: mailto:real@hey.com
 - label: LinkedIn
   url: https://www.linkedin.com/in/real/
 - label: Strava
