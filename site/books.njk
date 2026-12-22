@@ -1,0 +1,37 @@
+---
+layout: base.njk
+title: Books
+views:
+  - { field: year, label: By year, url: /books/ }
+  - { field: author, label: By author, url: /books/by-author/ }
+  - { field: language, label: By language, url: /books/by-language/ }
+pagination:
+  data: views
+  size: 1
+  alias: view
+permalink: "{{ view.url }}"
+---
+<h1>Books</h1>
+<nav aria-label="Sort books">
+  <ul>
+    {%- for item in views %}
+    <li><a href="{{ item.url }}"{% if item.url == view.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+    {%- endfor %}
+  </ul>
+</nav>
+{%- for group in collections.bookViews[view.field] %}
+<section id="{{ group.slug }}">
+  {%- if view.field == "author" and group.slug | hasPortrait %}
+  <img src="/portraits/{{ group.slug }}.svg" alt="" width="96" height="96" loading="lazy">
+  {%- endif %}
+  <h2>{{ group.name }}</h2>
+  <ul>
+    {%- for book in group.books %}
+    <li><cite>{{ book.title }}</cite>
+      {%- if view.field != "author" %}, {{ book.author }}{% endif %}
+      {%- if view.field != "language" %} · {{ book.language }}{% endif %}
+      {%- if view.field != "year" %} · {{ book.year }}{% endif %}</li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

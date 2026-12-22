@@ -1,0 +1,11 @@
+---
+layout: base.njk
+title: Contact
+permalink: /contact-me/
+---
+<h1>Contact</h1>
+<ul>
+  {%- for item in contact %}
+  <li><a href="{{ item.url }}">{{ item.label }}</a></li>
+  {%- endfor %}
+</ul>

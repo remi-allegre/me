@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: Races
+permalink: /races/
+---
+<h1>Races</h1>
+<ul>
+  {%- for race in races | sort(true, false, "date") %}
+  <li>{% if race.strava %}<a href="{{ race.strava }}">{{ race.name }}</a>{% else %}{{ race.name }}{% endif %}
+    · <time datetime="{{ race.date }}">{{ race.date | longDate }}</time>
+    {%- if race.distance %} · {{ race.distance }}{% endif %}
+    {%- if race.time %} · {{ race.time }}{% endif %}
+    {%- if race.location %} · {{ race.location }}{% endif %}</li>
+  {%- endfor %}
+</ul>

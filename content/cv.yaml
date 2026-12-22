@@ -1,0 +1,89 @@
+intro: |
+  I’m Remi Knudsen Allegre, a seasoned technologist with 15+ years of strategic and operational experience within B2B SaaS across Product and Operations.
+
+  I’m currently Lead Product Engineer at Heimstaden where I joined a small talented team building a market leading Property Management Platform to handle the entire lifecycle of Heimstaden Germany’s 30,000+ rental units. Prior to this, I was part of SalesScreen’s founding team where I spent 10 years leading Business, Data & Revenue Operations. During that time, we grew the business from a local consultancy shop to a global Scale-Up ($7M+ ARR, 40+ employees).
+
+  I'm empathic, curious, hardworking, loyal and a down-to-earth team player.
+
+jobs:
+  - role: "Lead Product Engineer"
+    company: "Heimstaden"
+    start: "Oct. '23"
+    end: "Present"
+    location: "Oslo, Norway [Remote]"
+    description: |
+      Key member of the in-house team building Heimstaden’s Property Management Platform, leveraging a new generation of visual & agentic development stack: Xano (Backend), Claude / WeWeb / Retool (Frontend), Camunda (Business Process Orchestration). Promoted from Senior to Lead Prod. Eng. in Apr ‘25. Product owner for Contract Management (30K+ contracts under management) & Billing (25M€ processed monthly) products. Member of the Architecture board.
+  - role: "SVP Business Operations"
+    company: "SalesScreen"
+    start: "Apr. '20"
+    end: "Sep. '23"
+    location: "Oslo, Norway [Remote]"
+    description: |
+      Member of the Global Management Team & Leader for all Business, Data and Revenue Operations efforts globally with a strong focus on business automation, change management & strategy. Hybrid role combining strategic & operational responsibilities.
+      Additional responsibilities: Financial Modeling, Procurement & overall Tech Stack Administration, Security & Compliance, and Commission Management.
+  - role: "Chief Operating Officer"
+    company: "SalesScreen"
+    start: "Jun. '15"
+    end: "Mar '20"
+    location: "Trondheim, Norway [Remote]"
+    description: |
+      Member of the Leader Group & Leader for all Business, Data, Finance and People Operations efforts globally.
+      Additional responsibilities: Marketing Operations, Procurement & Tech Stack Administration, and Commission Management, Non-voting advising member to the board.
+  - role: "Operations Manager & Web Designer"
+    company: "SalesScreen"
+    start: "Apr '13"
+    end: "May '15"
+    location: "Trondheim, Norway [On Site]"
+    description: |
+      Overall manager for the company's IT infrastructure.
+      Additional responsibilities: deployment of monitoring, alerting & support systems, web design & development of all company websites as well as several external projects and project lead in many cross-functional projects across Marketing, Product, Design & IT.
+  - role: "Co-Founder & CMO"
+    company: "Florett Technologies"
+    start: "Mar '12"
+    end: "Feb '13"
+    location: "Trondheim, Norway [On Site]"
+    description: |
+      Product development, design, marketing and sales for our product line which includes ITsquare (B2B tender portal for IT-services w/ 60+ suppliers) & MindTheMoose (B2C price comparator for physical retail stores - Subsidized by Innovation Norway).
+  - role: "Support & Installation Manager"
+    company: "Vizrt"
+    start: "Oct '08"
+    end: "Feb '12"
+    location: "Trondheim, Norway [On Site]"
+    description: |
+      Leader for the global support & installation team for the Mobile & Online Video Product Line. Direct manager for a globally distributed team of 4 engineers. Installation, testing, monitoring, maintenance and support of mobile TV platforms for some of the largest broadcasters worldwide (e.g. CNN & AlJazeera). Promoted from Support & Installation Engineer in Sept '10 following Adactus’ acquisition by Vizrt.
+
+skills:
+  - label: "Languages"
+    items: "French (C2), English (C1), Norwegian (C1), Italian (B1), Russian (A1)"
+  - label: "Productivity"
+    items: "Notion, Zapier, Camunda"
+  - label: "Development"
+    items: "Retool, WeWeb, Xano, Javascript"
+  - label: "Data Analysis"
+    items: "Excel, PowerBI"
+  - label: "Commercial"
+    items: "Salesforce, GetAccept, ZoomInfo"
+  - label: "Finance"
+    items: "Chargebee"
+
+education:
+  - title: "MSc. Telecommunication Eng."
+    school: "INSA Toulouse"
+    dates: "Sep '03 → Jul '08"
+    location: "Toulouse, France"
+  - title: "Semester Exchange"
+    school: "Politecnico di Torino"
+    dates: "Sep '07 → Jan '08"
+    location: "Turin, Italy"
+  - title: "Master Thesis"
+    school: "SFR"
+    dates: "Feb '08 → Jul '08"
+    location: "Lyon, France"
+
+certifications:
+  - title: "Notion Essentials"
+    url: https://www.credly.com/badges/bae5a2b5-1a0f-4601-89c8-7fbb38e43ada
+  - title: "Notion Settings & Sharing"
+    url: https://www.credly.com/badges/911e657e-a8f0-4999-85ce-5b6f66da29d7
+
+interests: "Ultra-Running, Reading, Piano & Chess."
