@@ -2,9 +2,11 @@
 # The other names in braces are computed from the books and races.
 title: Hi, I’m Remi Knudsen Allegre.
 intro: |
-  I grew up on the French Riviera and moved to Trondheim, Norway {fjord} after my Engineering studies in Toulouse.
+  I grew up on the French Riviera and moved to Trondheim, Norway {fjord} after my Engineering studies in Toulouse. I still live here today with my wife and my two boys.
 
-  I run far and mostly on [trails](https://www.strava.com/athletes/iamreal) {trail}, I compete in [Ultra races](/races/), I try to [read](/books/) every day {book} and I play badly both [chess](https://www.chess.com/member/reknal) {pawn} and piano {piano}. I am a wine enthusiast {wine}, I speak four languages and I am a nerd for business software.
+  I’m currently Founding Product Engineer at [Apart Tech](/cv/), building a Property Management System from the ground up.
+
+  When I am not working or spending time with my family, I run far and mostly on [trails](https://www.strava.com/athletes/iamreal) {trail}, I compete in [Ultra races](/races/), I try to [read](/books/) every day {book} and I play badly both [chess](https://www.chess.com/member/reknal) {pawn} and piano {piano}. I am a wine enthusiast {wine}, I speak four languages and I am a nerd for business software.
 
 work:
   text: Founding Product Engineer at Apart Tech, building a Property Management System. Before that, Lead Product Engineer at Heimstaden and ten years at SalesScreen, from the founding team on.
