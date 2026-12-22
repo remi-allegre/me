@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Nikolai Gogol</title>
+  <path d="M0 0h120v120H0Z" fill="#ffc4cf"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M35 82C26 40 42 24 60 25C78 24 94 40 85 82C78 86 75 80 76 74L44 74C45 80 42 86 35 82Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M41 58a19 27 0 1 0 38 0a19 27 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M40 58C38 40 50 32 72 33C80 38 82 48 80 58C76 50 74 44 70 38C60 42 46 44 40 58Z" fill="#2b1030"/>
+  <path d="M50 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M66 56a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M47 51q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M64 51q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M60 56C60 62 54 70 57 73q4 2 7 -1" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M49 77C54 73 58 75 60 76C62 75 66 73 71 77C66 80 54 80 49 77Z" fill="#2b1030"/>
+</svg>

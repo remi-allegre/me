@@ -3,9 +3,11 @@ layout: base.njk
 title: Contact
 permalink: /contact-me/
 ---
-<h1>Contact</h1>
-<ul>
-  {%- for item in contact %}
-  <li><a href="{{ item.url }}">{{ item.label }}</a></li>
-  {%- endfor %}
-</ul>
+<main class="page">
+  <h1>Contact</h1>
+  <div>
+    {%- for item in contact %}
+    <a class="line" href="{{ item.url }}"><strong>{{ item.label }}</strong><span class="address">{{ item.text }}</span></a>
+    {%- endfor %}
+  </div>
+</main>

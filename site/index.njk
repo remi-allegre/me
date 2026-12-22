@@ -1,4 +1,63 @@
 ---
 layout: base.njk
 ---
-{{ home | safe }}
+{% import "portrait.njk" as portrait %}
+{%- set d = collections.derived -%}
+{%- macro links(items) %}<p class="links">{% for item in items %}<a class="link" href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</p>{% endmacro -%}
+<main class="home">
+  <div class="intro">
+    <h1>{{ home.title }}</h1>
+    {{ home.intro | markdown | fill(d.facts) | safe }}
+  </div>
+  <div>
+    <section class="block">
+      <h2>Work</h2>
+      <div>
+        <p>{{ home.work.text }}</p>
+        {{ links(home.work.links) }}
+      </div>
+      {%- set jobs = home.work.timeline | timeline %}
+      <div class="figure" role="img" aria-label="{% for job in jobs %}{{ job.company }} since {{ job.year }}{% if not loop.last %}, then {% endif %}{% endfor %}">
+        <div class="timeline">
+          {%- for job in jobs %}<span{% if job.current %} class="current"{% endif %} style="flex-grow: {{ job.months }}"></span>{% endfor -%}
+        </div>
+        <div class="legend">{% for job in jobs %}{% if job.label %}<span>{{ job.label }}</span>{% endif %}{% endfor %}</div>
+      </div>
+    </section>
+    <section class="block">
+      <h2>Running</h2>
+      <div>
+        <p>{{ home.running.text | fill(d.facts) }}</p>
+        {{ links(home.running.links) }}
+      </div>
+      <div class="figure" role="img" aria-label="Distance of each race, from {{ d.facts.firstRaceYear }} to {{ d.races[0].date | truncate(4, true, "") }}">
+        <div class="climb">
+          {%- for race in d.races | reverse %}<span class="{% if race.longest %}longest{% elif not race.km %}unknown{% endif %}" style="height: {% if race.km %}{{ race.share }}%{% else %}8px{% endif %}"></span>{% endfor -%}
+        </div>
+        <div class="legend"><span>{{ d.facts.firstRaceYear }}</span>
+          {%- for race in d.races %}{% if race.longest and loop.index0 > 0 and loop.index < d.races.length %}<span>{{ race.distanceLabel }} in {{ race.date | truncate(4, true, "") }}</span>{% endif %}{% endfor -%}
+          <span>{{ d.races[0].date | truncate(4, true, "") }}</span></div>
+      </div>
+    </section>
+    <section class="block">
+      <h2>Reading</h2>
+      <div>
+        <p>{{ home.reading.text | fill(d.facts) }}</p>
+        {{ links(home.reading.links) }}
+      </div>
+      <div class="figure small-shelf" aria-hidden="true">
+        {%- for book in d.latest %}<span class="small-spine {{ book.language | lower }}" style="height: {{ book.spine.small }}px"></span>{% endfor -%}
+        <span class="gap"></span>
+        {%- for name in home.reading.authors %}{% set slug = name | slugify %}{% if slug | hasPortrait %}{{ portrait.framed(slug, "") }}{% endif %}{% endfor -%}
+      </div>
+    </section>
+    <section class="block">
+      <h2>Contact</h2>
+      <p>{{ home.contact.text }}</p>
+      <div>
+        <a class="link large" href="{{ contact[0].url }}">{{ contact[0].text }}</a>
+        <p class="links">{% for item in contact %}{% if not loop.first %}<a class="link" href="{{ item.url }}">{{ item.label }}</a>{% endif %}{% endfor %}</p>
+      </div>
+    </section>
+  </div>
+</main>

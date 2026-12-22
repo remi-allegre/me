@@ -3,14 +3,19 @@ layout: base.njk
 title: Races
 permalink: /races/
 ---
-<h1>Races</h1>
-<ul>
-  {%- for race in races | sort(true, false, "date") %}
-  <li>{% if race.strava %}<a href="{{ race.strava }}">{{ race.name }}</a>{% else %}{{ race.name }}{% endif %}
-    · <time datetime="{{ race.date }}">{{ race.date | longDate }}</time> · {{ race.type | capitalize }}
-    {%- if race.distance %} · {{ race.distance }}{% endif %}
-    {%- if race.type == "trail" and race.elevation_m %} · {{ race.elevation_m }} m elevation gain{% endif %}
-    {%- if race.time %} · {{ race.time }}{% endif %}
-    {%- if race.location %} · {{ race.location }}{% endif %}</li>
-  {%- endfor %}
-</ul>
+<main class="page">
+  <h1>Races</h1>
+  <ul class="races">
+    {%- for race in collections.derived.races %}
+    <li>
+      <{% if race.strava %}a href="{{ race.strava }}"{% else %}div{% endif %} class="race">
+        <strong>{{ race.name }}</strong>
+        <span class="distance">{% if race.km %}<span class="bar{% if race.longest %} longest{% endif %}" style="width: {{ race.share * 0.72 }}%"></span><span>{{ race.distanceLabel }}</span>{% endif %}</span>
+        <span class="kind"><span class="type {{ race.type }}">{{ race.type }}</span>{% if race.climb %}<span>{{ race.climb }}</span>{% endif %}</span>
+        <span class="time">{{ race.time }}</span>
+        <time datetime="{{ race.date }}">{{ race.dateLabel }}</time>
+      </{% if race.strava %}a{% else %}div{% endif %}>
+    </li>
+    {%- endfor %}
+  </ul>
+</main>

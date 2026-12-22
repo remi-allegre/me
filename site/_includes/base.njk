@@ -6,19 +6,20 @@
     <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
     <meta name="description" content="{{ site.description }}">
     <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+    <link rel="stylesheet" href="/assets/style.css">
+    {%- if script %}
+    <script src="{{ script }}" defer></script>
+    {%- endif %}
   </head>
   <body>
-    <header>
+    <header class="top">
+      <a class="name" href="/">{{ site.name }}</a>
       <nav aria-label="Main">
-        <ul>
-          {%- for item in site.menu %}
-          <li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
-          {%- endfor %}
-        </ul>
+        {%- for item in site.menu %}
+        <a href="{{ item.url }}"{% if item.url == page.url or (item.url != "/" and item.url in page.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {%- endfor %}
       </nav>
     </header>
-    <main>
-      {{ content | safe }}
-    </main>
+    {{ content | safe }}
   </body>
 </html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Svetlana Alexievich</title>
+  <path d="M0 0h120v120H0Z" fill="#ffd3bd"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#e63b24"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M34 74C28 34 44 24 60 24C78 24 92 36 86 74C80 80 76 76 76 70L44 70C44 78 38 80 34 74Z" fill="#a8432b"/>
+  <path d="M40 58a20 26 0 1 0 40 0a20 26 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M38 56C38 38 50 32 66 34C76 36 82 44 82 56C74 52 66 46 62 41C56 48 46 52 38 56Z" fill="#a8432b"/>
+  <path d="M49 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 53q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M65 53q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M60 58L57 67h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M53 75q7 5 14 0" fill="none" stroke="#e63b24" stroke-width="2.6"/>
+  <path d="M48 96q12 12 24 0" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</svg>

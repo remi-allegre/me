@@ -1,6 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { checkContent, groupBooks, slugify } from "../lib/content.js";
+import { fill, homeFacts, timeline } from "../lib/home.js";
+import { describeRaces } from "../lib/races.js";
 
 const authors = [
   { name: "Leo Tolstoy", sort_name: "Tolstoy" },
@@ -21,9 +23,37 @@ const names = (field) => groupBooks(books, authors, field).map((group) => group.
 
 test("groups books by year, author and language", () => {
   assert.deepEqual(names("year"), ["2024", "2022"]);
-  assert.deepEqual(names("author"), ["Honoré de Balzac", "Leo Tolstoy"]);
+  assert.deepEqual(names("author"), ["Leo Tolstoy", "Honoré de Balzac"]);
   assert.deepEqual(names("language"), ["English", "French"]);
-  assert.deepEqual(groupBooks(books, authors, "author")[1].books.map((b) => b.year), ["2024", "2022"]);
+  assert.deepEqual(groupBooks(books, authors, "author")[0].books.map((b) => b.year), ["2024", "2022"]);
+});
+
+test("lists authors with a portrait first when they are tied", () => {
+  const one = [books[1], books[2]];
+  const order = (drawn) => groupBooks(one, authors, "author", (slug) => slug === drawn).map((g) => g.name);
+  assert.equal(order()[0], "Honoré de Balzac");
+  assert.equal(order("leo-tolstoy")[0], "Leo Tolstoy");
+});
+
+test("describes races and computes the home page numbers", () => {
+  const races = describeRaces([
+    race({ name: "City run", date: "2014-09-06", type: "road", distance: "Half", elevation_m: "" }),
+    race({ distance: "80K" }),
+  ]);
+  assert.deepEqual(races.map((r) => r.name), ["Ecotrail", "City run"]);
+  assert.deepEqual(races.map((r) => r.climb), ["2,061 m climb", ""]);
+  assert.deepEqual(races.map((r) => r.longest), [true, false]);
+  const facts = homeFacts(books, authors, races);
+  assert.equal(
+    fill("{raceCount}, {firstRaceYear}, {shortestRace}-{longestRace}, {yearBookCount} in {lastBookYear}, {bookLanguages}", facts),
+    "2, 2014, 21.1-80, 1 in 2024, English and French",
+  );
+  assert.throws(() => fill("{nope}", facts), /unknown name/);
+});
+
+test("makes the current job grow", () => {
+  const jobs = timeline([{ from: "2020-01", to: "2021-01" }, { from: "2021-01" }], new Date("2021-07-15"));
+  assert.deepEqual(jobs.map((job) => [job.months, job.current]), [[12, false], [6, true]]);
 });
 
 test("accepts valid content", () => {
@@ -40,6 +70,7 @@ test("reports every content mistake", () => {
   assert.throws(check({ races: [race({ strava: "x" })] }), /invalid Strava/);
   assert.throws(check({ races: [race({ type: "track" })] }), /road or trail/);
   assert.throws(check({ races: [race({ elevation_m: "2061 m" })] }), /invalid elevation/);
+  assert.throws(check({ races: [race({ distance: "50 km" })] }), /distance must be/);
   assert.throws(check({ races: [race({ time: "4h46" })] }), /invalid time/);
 });
 

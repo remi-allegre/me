@@ -2,9 +2,7 @@ name: Remi Knudsen Allegre
 url: https://www.iamreal.fyi
 description: Personal website of Remi Knudsen Allegre.
 menu:
-  - { label: Home, url: / }
   - { label: Books, url: /books/ }
   - { label: Races, url: /races/ }
   - { label: CV, url: /cv/ }
-  - { label: Writing, url: "https://world.hey.com/real" }
   - { label: Contact, url: /contact-me/ }

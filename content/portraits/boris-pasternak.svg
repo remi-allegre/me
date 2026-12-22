@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Boris Pasternak</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M56 100h8l3 20h-14Z" fill="#e63b24"/>
+  <path d="M41 48C42 30 78 30 79 48L80 70C78 84 68 90 60 90C52 90 42 84 40 70Z" fill="#ffb79e"/>
+  <path d="M40 56C36 32 50 24 66 26C82 28 84 42 80 56C78 48 76 44 72 40C60 42 52 40 50 36C46 42 42 48 40 56Z" fill="#5e4a4a"/>
+  <path d="M49 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M45 51q6 -3 11 1M64 52q5 -4 11 -1" fill="none" stroke="#2b1030" stroke-width="3"/>
+  <path d="M60 58L57 70h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M52 78q8 3 16 0" fill="none" stroke="#2b1030" stroke-width="3"/>
+</svg>

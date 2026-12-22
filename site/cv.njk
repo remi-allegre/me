@@ -3,34 +3,39 @@ layout: base.njk
 title: CV
 permalink: /cv/
 ---
-<h1>CV</h1>
-{{ cv.intro | markdown | safe }}
-<h2>Career</h2>
-{%- for job in cv.jobs %}
-<section>
-  <h3>{{ job.role }}, {{ job.company }}</h3>
-  <p>{{ job.start }} – {{ job.end }} · {{ job.location }}</p>
-  {{ job.description | markdown | safe }}
-</section>
-{%- endfor %}
-<h2>Skills</h2>
-<dl>
-  {%- for skill in cv.skills %}
-  <dt>{{ skill.label }}</dt>
-  <dd>{{ skill.items }}</dd>
-  {%- endfor %}
-</dl>
-<h2>Education</h2>
-<ul>
-  {%- for item in cv.education %}
-  <li>{{ item.title }}, {{ item.school }} · {{ item.dates }} · {{ item.location }}</li>
-  {%- endfor %}
-</ul>
-<h2>Certifications</h2>
-<ul>
-  {%- for item in cv.certifications %}
-  <li><a href="{{ item.url }}">{{ item.title }}</a></li>
-  {%- endfor %}
-</ul>
-<h2>Personal interests</h2>
-<p>{{ cv.interests }}</p>
+<main class="page">
+  <h1>{{ cv.headline }}</h1>
+  <div class="prose">{{ cv.intro | markdown | safe }}</div>
+  <section>
+    <h2>Career</h2>
+    {%- for job in cv.jobs %}
+    <div class="line">
+      <strong>{{ job.company }}</strong>
+      <div><h3>{{ job.role }}</h3>{{ job.description | markdown | safe }}</div>
+      <p class="end">{{ job.start }} – {{ job.end }}<br><span class="quiet">{{ job.location }}</span></p>
+    </div>
+    {%- endfor %}
+  </section>
+  <section>
+    <h2>Skills</h2>
+    {%- for skill in cv.skills %}
+    <div class="line"><strong>{{ skill.label }}</strong><span>{{ skill.items }}</span></div>
+    {%- endfor %}
+  </section>
+  <section>
+    <h2>Education</h2>
+    {%- for item in cv.education %}
+    <div class="line"><strong>{{ item.school }}</strong><span>{{ item.title }}<br><span class="quiet">{{ item.location }}</span></span><span class="end">{{ item.dates }}</span></div>
+    {%- endfor %}
+  </section>
+  <section>
+    <h2>Certifications</h2>
+    {%- for item in cv.certifications %}
+    <a class="line" href="{{ item.url }}"><strong>{{ item.title }}</strong></a>
+    {%- endfor %}
+  </section>
+  <section>
+    <h2>Personal interests</h2>
+    <p>{{ cv.interests }}</p>
+  </section>
+</main>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Honoré de Balzac</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#2b1030"/>
+  <path d="M32 56C26 24 50 20 62 22C88 20 94 40 88 74L80 80L38 80C30 76 32 64 32 56Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M46 94L60 112L74 94L60 100Z" fill="#ffffff"/>
+  <path d="M35 60a25 28 0 1 0 50 0a25 28 0 1 0 -50 0Z" fill="#ffb79e"/>
+  <path d="M35 54C36 36 52 32 62 36C74 34 84 40 85 54C76 50 74 42 66 42C52 44 42 44 35 54Z" fill="#2b1030"/>
+  <path d="M48 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M68 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M45 52q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.6"/>
+  <path d="M66 52q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.6"/>
+  <path d="M60 58L57 69h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M46 76C50 69 58 71 60 73C62 71 70 69 74 76C68 77 64 76 60 76C56 76 52 77 46 76Z" fill="#2b1030"/>
+  <path d="M55 81h10" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M50 89q10 5 20 0" fill="none" stroke="#2b1030" stroke-width="1.8"/>
+</svg>
