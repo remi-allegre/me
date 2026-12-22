@@ -3,15 +3,22 @@ headline: 15+ years in B2B SaaS, across Product and Operations
 intro: |
   I’m Remi Knudsen Allegre, a seasoned technologist with 15+ years of strategic and operational experience within B2B SaaS across Product and Operations.
 
-  I’m currently Lead Product Engineer at Heimstaden where I joined a small talented team building a market leading Property Management Platform to handle the entire lifecycle of Heimstaden Germany’s 30,000+ rental units. Prior to this, I was part of SalesScreen’s founding team where I spent 10 years leading Business, Data & Revenue Operations. During that time, we grew the business from a local consultancy shop to a global Scale-Up ($7M+ ARR, 40+ employees).
+  I’m currently Founding Product Engineer at Apart Tech, a small, AI-first team building a Property Management System from the ground up for the residential rental market. Before that, I was Lead Product Engineer at Heimstaden, where I joined a small talented team building a market leading Property Management Platform to handle the entire lifecycle of Heimstaden Germany’s 30,000+ rental units. Prior to this, I was part of SalesScreen’s founding team where I spent 10 years leading Business, Data & Revenue Operations. During that time, we grew the business from a local consultancy shop to a global Scale-Up ($7M+ ARR, 40+ employees).
 
   I'm empathic, curious, hardworking, loyal and a down-to-earth team player.
 
 jobs:
+  - role: "Founding Product Engineer"
+    company: "Apart Tech"
+    start: "May '26"
+    end: "Present"
+    location: "Oslo, Norway [Hybrid]"
+    description: |
+      Part of a small, AI-first team building a Property Management System from the ground up for the residential rental market.
   - role: "Lead Product Engineer"
     company: "Heimstaden"
     start: "Oct. '23"
-    end: "Present"
+    end: "Apr. '26"
     location: "Oslo, Norway [Remote]"
     description: |
       Key member of the in-house team building Heimstaden’s Property Management Platform, leveraging a new generation of visual & agentic development stack: Xano (Backend), Claude / WeWeb / Retool (Frontend), Camunda (Business Process Orchestration). Promoted from Senior to Lead Prod. Eng. in Apr ‘25. Product owner for Contract Management (30K+ contracts under management) & Billing (25M€ processed monthly) products. Member of the Architecture board.
@@ -55,12 +62,14 @@ jobs:
       Leader for the global support & installation team for the Mobile & Online Video Product Line. Direct manager for a globally distributed team of 4 engineers. Installation, testing, monitoring, maintenance and support of mobile TV platforms for some of the largest broadcasters worldwide (e.g. CNN & AlJazeera). Promoted from Support & Installation Engineer in Sept '10 following Adactus’ acquisition by Vizrt.
 
 skills:
+  - label: "Product"
+    items: "Product Management, Product Design"
   - label: "Languages"
     items: "French (C2), English (C1), Norwegian (C1), Italian (B1), Russian (A1)"
   - label: "Productivity"
     items: "Notion, Zapier, Camunda"
   - label: "Development"
-    items: "Retool, WeWeb, Xano, Javascript"
+    items: "Claude Code, Retool, WeWeb, Xano, Javascript"
   - label: "Data Analysis"
     items: "Excel, PowerBI"
   - label: "Commercial"

@@ -7,7 +7,7 @@ intro: |
   I run far and mostly on [trails](https://www.strava.com/athletes/iamreal) {trail}, I compete in [Ultra races](/races/), I try to [read](/books/) every day {book} and I play badly both [chess](https://www.chess.com/member/reknal) {pawn} and piano {piano}. I am a wine enthusiast {wine}, I speak four languages and I am a nerd for business software.
 
 work:
-  text: Lead Product Engineer at Heimstaden, building a Property Management Platform. Before that, ten years at SalesScreen, from the founding team on.
+  text: Founding Product Engineer at Apart Tech, building a Property Management System. Before that, Lead Product Engineer at Heimstaden and ten years at SalesScreen, from the founding team on.
   links:
     - { label: See my CV, url: /cv/ }
   # The bar next to the text. No "to" means it is the current job; "label" is shown under the bar.
@@ -15,7 +15,8 @@ work:
     - { company: Vizrt, from: 2008-10, to: 2012-03, label: "Vizrt, 2008" }
     - { company: Florett Technologies, from: 2012-03, to: 2013-03 }
     - { company: SalesScreen, from: 2013-04, to: 2023-10, label: SalesScreen }
-    - { company: Heimstaden, from: 2023-10, label: Heimstaden }
+    - { company: Heimstaden, from: 2023-10, to: 2026-05, label: Heimstaden }
+    - { company: Apart Tech, from: 2026-05, label: Apart }
 
 running:
   text: "{raceCount} races since {firstRaceYear}, from {shortestRace} km to {longestRace} km. The last one was {lastRace}, {lastRaceDate}."
