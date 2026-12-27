@@ -1,24 +1,31 @@
 @font-face {
-  font-family: "Schibsted Grotesk";
+  font-family: "Familjen Grotesk";
   font-display: swap;
-  font-weight: 400 900;
-  src: url("fonts/schibsted-grotesk-latin-ext-wght-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
-    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  font-weight: 400 700;
+  src: url("fonts/familjen-grotesk-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0,
+    U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC,
+    U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020,
+    U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA,
+    U+20BC-20BD;
 }
 @font-face {
-  font-family: "Schibsted Grotesk";
+  font-family: "Familjen Grotesk";
   font-display: swap;
-  font-weight: 400 900;
-  src: url("fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
-    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  font-weight: 400 700;
+  src: url("fonts/familjen-grotesk-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304,
+    U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026,
+    U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
 }
 
 :root {
-  --ink: #111;
-  --quiet: #555;
-  --mark: #ffe14d;
+  --ground: #e6f2f3;
+  --ink: #072d38;
+  --quiet: #3d5c65;
+  --mark: #ff7d5c;
+  --soft: #b5d0d4;
+  --mid: #6f979f;
   --side: clamp(18px, 5vw, 72px);
   /* Small portraits: on a spine, and in the list. */
   --face-spine: 18px;
@@ -26,24 +33,24 @@
 }
 
 /* One colour per reading language: background, then text. */
-.french { --book: #1d3fbb; --on-book: #fff; }
-.english { --book: #ff8a66; --on-book: #14151a; }
-.norwegian { --book: #ffd24a; --on-book: #14151a; }
-.italian { --book: #1f6b45; --on-book: #fff; }
-.russian { --book: #7a1f3d; --on-book: #fff; }
+.french { --book: #0c5a6b; --on-book: #fff; }
+.english { --book: #ff8a6c; --on-book: #072d38; }
+.norwegian { --book: #8fccd2; --on-book: #072d38; }
+.italian { --book: #46682a; --on-book: #fff; }
+.russian { --book: #5a2a52; --on-book: #fff; }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body {
   margin: 0;
-  background: #fff;
+  background: var(--ground);
   color: var(--ink);
-  font: 17px/1.5 "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  font: 18px/1.5 "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
 }
 h1, h2, h3, p, ul { margin: 0; }
 ul { list-style: none; padding: 0; }
 a { color: inherit; }
-strong { font-weight: 600; }
+strong { font-weight: 700; }
 img { display: block; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
 a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
@@ -56,7 +63,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-o
 }
 .top nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
 .top a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-.top .name { font-weight: 600; }
+.top .name { font-weight: 700; }
 .top nav a:hover, .top nav a[aria-current] {
   text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .3em;
 }
@@ -64,17 +71,17 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-o
 /* Shared by the inner pages */
 .page { padding: clamp(20px, 3vw, 40px) var(--side) 72px; display: grid; gap: 32px; }
 .page h1, .books h1 {
-  font-size: clamp(36px, 4.8vw, 60px); line-height: 1.04; font-weight: 500; letter-spacing: -.03em; text-wrap: balance;
+  font-size: clamp(36px, 4.8vw, 60px); line-height: 1.04; font-weight: 600; letter-spacing: -.035em; text-wrap: balance;
 }
-.page h2 { font-size: 26px; line-height: 1.15; font-weight: 600; letter-spacing: -.02em; margin: 12px 0 14px; }
-.page h3 { font-size: inherit; font-weight: 600; }
+.page h2 { font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; margin: 12px 0 14px; }
+.page h3 { font-size: inherit; font-weight: 700; }
 .prose { display: grid; gap: 12px; max-width: 68ch; }
 .line {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1.2fr); gap: 2px 28px;
   padding: 14px 0; border-top: 1px solid var(--ink); text-decoration: none;
 }
 .line:last-child { border-bottom: 1px solid var(--ink); }
-a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--ink), 12px 0 var(--ink); }
+a.line:hover { background: var(--ink); color: var(--ground); box-shadow: -12px 0 var(--ink), 12px 0 var(--ink); }
 .end { text-align: right; }
 .address { overflow-wrap: anywhere; }
 
@@ -83,7 +90,7 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
   text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .14em;
 }
 .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
-.link.large { font-size: 26px; line-height: 1.3; font-weight: 600; }
+.link.large { font-size: 26px; line-height: 1.3; font-weight: 700; }
 
 /* Home */
 .home { padding: clamp(20px, 4vw, 52px) var(--side) 64px; display: grid; gap: clamp(44px, 6vw, 80px); }
@@ -91,26 +98,26 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
   display: grid; gap: .7em; max-width: 27em;
   font-size: clamp(25px, 3.35vw, 43px); line-height: 1.32; letter-spacing: -.02em;
 }
-.intro h1 { font: inherit; font-weight: 700; }
+.intro h1 { font: inherit; font-weight: 700; letter-spacing: -.035em; }
 .icon { display: inline-block; height: 1.05em; vertical-align: -.2em; margin: 0 .12em; overflow: visible; }
 .block {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 2fr); gap: 14px 40px;
   padding: 26px 0; border-top: 2px solid var(--ink);
 }
-.block h2 { font-size: 26px; line-height: 1.15; font-weight: 600; letter-spacing: -.02em; }
+.block h2 { font-size: 26px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
 .block > div:not(.figure) { display: grid; gap: 12px; align-content: start; justify-items: start; }
 .block p:not(.links) { max-width: 40ch; }
 .figure { align-self: end; }
 .legend { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; font-size: 15px; }
 .timeline { display: flex; gap: 3px; height: 34px; }
 .timeline span { flex: 1 1 0; background: var(--ink); }
-.timeline span:nth-child(1) { background: #c9c9c9; }
-.timeline span:nth-child(2) { background: #8a8a8a; }
+.timeline span:nth-child(1) { background: var(--soft); }
+.timeline span:nth-child(2) { background: var(--mid); }
 .timeline .current { background: var(--mark); box-shadow: inset 0 0 0 2px var(--ink); }
 .climb { display: flex; align-items: flex-end; gap: 6px; height: 104px; border-bottom: 3px solid var(--ink); }
 .climb span { flex: 1; background: var(--ink); }
 .climb .longest { background: var(--mark); box-shadow: inset 0 0 0 2px var(--ink); }
-.climb .unknown { background: #fff; box-shadow: inset 0 0 0 2px var(--ink); }
+.climb .unknown { background: var(--ground); box-shadow: inset 0 0 0 2px var(--ink); }
 .small-shelf { display: flex; align-items: flex-end; gap: 3px; border-bottom: 6px solid var(--ink); }
 .small-spine { flex: 0 1 20px; background: var(--book); padding-top: 10px; }
 .small-spine::before { content: ""; display: block; height: 3px; background: var(--on-book); }
@@ -140,16 +147,16 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px;
   border: 1.5px solid var(--ink); text-decoration: none;
 }
-.choice[aria-pressed="true"], .choice[aria-current] { background: var(--ink); color: #fff; }
+.choice[aria-pressed="true"], .choice[aria-current] { background: var(--ink); color: var(--ground); }
 .swatch { width: 10px; height: 18px; background: var(--book); }
 [data-view="shelf"] .list, [data-view="list"] .shelf, [data-view="list"] .caption { display: none; }
-.books h2 span { font-weight: 400; color: #5a5c66; }
+.books h2 span { font-weight: 400; color: var(--quiet); }
 
 .shelf { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 40px 28px; }
 .shelf section { width: 100%; }
 /* The label sits beside the first shelf. The next ones start at the same place, with nothing beside them. */
 .spines { display: flex; flex-wrap: wrap; align-items: flex-end; row-gap: 22px; padding-left: 192px; }
-.shelf h2 { width: 160px; margin: 0 32px 0 -192px; font-size: 26px; line-height: 1; font-weight: 600; white-space: nowrap; }
+.shelf h2 { width: 160px; margin: 0 32px 0 -192px; font-size: 26px; line-height: 1; font-weight: 700; white-space: nowrap; }
 .board { display: block; flex: none; border-bottom: 8px solid var(--ink); }
 .board .framed { width: 104px; margin-right: 8px; }
 .by-author .shelf section {
@@ -183,7 +190,7 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 40px;
   border-top: 2px solid var(--ink); padding-top: 12px;
 }
-.list h2 { font-size: 24px; line-height: 1.2; font-weight: 600; }
+.list h2 { font-size: 24px; line-height: 1.2; font-weight: 700; }
 .list .framed { width: 104px; margin-bottom: 10px; }
 .list ul { display: grid; gap: 10px; align-content: start; }
 .list li { display: flex; gap: 12px; align-items: center; }
@@ -192,7 +199,7 @@ a.line:hover { background: var(--ink); color: #fff; box-shadow: -12px 0 var(--in
 .list .face { --face: var(--face-list); }
 .initials {
   display: flex; align-items: center; justify-content: center; width: var(--face-list); height: var(--face-list);
-  background: #ececec; font-size: 12px; font-weight: 600;
+  background: var(--soft); font-size: 12px; font-weight: 700;
 }
 
 /* Races */
@@ -206,8 +213,8 @@ a.race:hover strong { text-decoration: underline; }
 .bar.longest { background: var(--mark); box-shadow: inset 0 0 0 2px var(--ink); }
 .kind { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; white-space: nowrap; }
 .type { box-shadow: inset 0 0 0 2px var(--ink); padding: 3px 10px; font-size: 15px; line-height: 1.3; }
-.type.trail { background: var(--ink); color: #fff; }
-.time { font-weight: 600; font-variant-numeric: tabular-nums; }
+.type.trail { background: var(--ink); color: var(--ground); }
+.time { font-weight: 700; font-variant-numeric: tabular-nums; }
 .race time { text-align: right; white-space: nowrap; }
 
 /* The race list needs more room than the rest. */

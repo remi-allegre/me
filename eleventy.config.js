@@ -56,8 +56,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     "content/portraits/*.svg": "portraits",
     "site/assets": "assets",
-    "node_modules/@fontsource-variable/schibsted-grotesk/files/*-wght-normal.woff2": "assets/fonts",
-    "node_modules/@fontsource-variable/schibsted-grotesk/LICENSE": "assets/fonts/LICENSE",
+    "node_modules/@fontsource-variable/familjen-grotesk/files/*-wght-normal.woff2": "assets/fonts",
+    "node_modules/@fontsource-variable/familjen-grotesk/LICENSE": "assets/fonts/LICENSE",
   });
   eleventyConfig.addWatchTarget("./content/");
 

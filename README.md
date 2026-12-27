@@ -23,7 +23,7 @@ A book by a new author needs a line in both `books.csv` and `authors.csv`. The b
 
 The HTML templates are in `site/`, with the styles in `site/assets/style.css`. Each reading language has a colour there. The books pages work without JavaScript; `site/assets/books.js` adds the language filter and the list view.
 
-The font is [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk), served from the site itself under the SIL Open Font License.
+The font is [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), served from the site itself under the SIL Open Font License.
 
 ## Run it
 
