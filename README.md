@@ -38,4 +38,6 @@ npm run build  # writes _site/
 
 ## Publishing
 
-Not set up yet. The plan is a GitHub Actions workflow that builds the site and publishes it to GitHub Pages on every merge to `main`.
+Every merge to `main` publishes the site to GitHub Pages at <https://remi-allegre.github.io/me/>, with `.github/workflows/publish.yml`. To publish again without a change, run the Publish workflow from the Actions tab.
+
+After setting or removing a custom domain in the Pages settings, run it once more, because the links depend on the address.
