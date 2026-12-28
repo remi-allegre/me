@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Alain Gerber</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#33375c"/>
+  <path d="M43 94L54 122H66L77 94L60 104Z" fill="#ffffff"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M48 92Q60 103 72 92L70 104L60 116L50 104Z" fill="#8c2f4b"/>
+  <path d="M54 101h.1M60 104h.1M66 101h.1M57 108h.1M63 108h.1" fill="none" stroke="#ffd9e0" stroke-width="2"/>
+  <path d="M39 59a21 27 0 1 0 42 0a21 27 0 1 0 -42 0Z" fill="#ffb79e"/>
+  <path d="M38 60C31 52 32 38 40 33C42 25 52 21 60 23C70 19 82 26 83 35C90 42 88 54 82 60C82 52 80 47 76 43C72 45 68 41 64 40C59 44 54 40 50 41C45 42 40 50 38 60Z" fill="#4a2c2a"/>
+  <path d="M44 34q6 -6 13 -4M63 30q8 -3 14 4" fill="none" stroke="#7a5238" stroke-width="1.8"/>
+  <path d="M49 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 48q5 -3 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.4"/>
+  <path d="M65 48q5 -3 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.4"/>
+  <path d="M42 54h16q1 13 -8 13q-8 0 -8 -13ZM62 54h16q0 13 -8 13q-9 0 -8 -13ZM58 56q2 -2 4 0" fill="none" stroke="#2b1030" stroke-width="1.8"/>
+  <path d="M60 60L57 70h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 78q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>
