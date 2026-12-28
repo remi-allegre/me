@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Boris Vasilyev</title>
+  <path d="M0 0h120v120H0Z" fill="#c9d6ff"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#4f5a78"/>
+  <path d="M45 94L60 116L75 94L60 101Z" fill="#ffffff"/>
+  <path d="M56 101h8l3 21h-14Z" fill="#2b1030"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M41 58a19 29 0 1 0 38 0a19 29 0 1 0 -38 0Z" fill="#ffb79e"/>
+  <path d="M40 54C35 42 38 30 44 29L46 22L52 25L57 18L62 24L69 19L71 26L78 27C84 34 84 44 80 54C79 46 77 41 73 37C65 34 55 34 47 37C43 41 41 46 40 54Z" fill="#e9e5ea"/>
+  <path d="M51 43h18M53 39h14" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+  <path d="M48 71q-3 4 -2 8M72 71q3 4 2 8" fill="none" stroke="#c97f6b" stroke-width="1.5"/>
+  <path d="M49 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 49q5 -4 9 0" fill="none" stroke="#bdb6c2" stroke-width="2.4"/>
+  <path d="M65 49q5 -4 9 0" fill="none" stroke="#bdb6c2" stroke-width="2.4"/>
+  <path d="M42 52h16v10q-1 4 -6 4h-5q-5 0 -5 -6ZM62 52h16v8q0 6 -5 6h-5q-5 0 -6 -4ZM58 55h4" fill="none" stroke="#7a4a28" stroke-width="3"/>
+  <path d="M60 61L57 70h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M50 77C54 72 58 72 60 74C62 72 66 72 70 77C65 78 55 78 50 77Z" fill="#e9e5ea"/>
+  <path d="M55 82h10" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>

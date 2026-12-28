@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Jean-Michel Décugis</title>
+  <path d="M0 0h120v120H0Z" fill="#ffd3bd"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#33375c"/>
+  <path d="M44 94L60 118L76 94L60 102Z" fill="#ffffff"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M40 58a20 28 0 1 0 40 0a20 28 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M39 56C33 40 41 29 48 28C54 21 66 22 70 26C80 26 87 40 81 56C80 48 78 44 75 40C70 42 68 37 63 38C58 42 54 37 50 39C45 42 41 48 39 56Z" fill="#6b4032"/>
+  <path d="M52 46h16" fill="none" stroke="#c97f6b" stroke-width="1.4"/>
+  <path d="M49 69q-3 4 -2 8M71 69q3 4 2 8" fill="none" stroke="#c97f6b" stroke-width="1.5"/>
+  <path d="M49 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 52q5 -4 9 0" fill="none" stroke="#6b4032" stroke-width="2.8"/>
+  <path d="M65 52q5 -4 9 0" fill="none" stroke="#6b4032" stroke-width="2.8"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M54 78q6 3 12 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>
