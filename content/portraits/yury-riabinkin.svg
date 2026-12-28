@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Yury Riabinkin</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#e9ecf5"/>
+  <path d="M34 60a5 7 0 1 0 10 0a5 7 0 1 0 -10 0Z" fill="#ffb79e"/>
+  <path d="M76 60a5 7 0 1 0 10 0a5 7 0 1 0 -10 0Z" fill="#ffb79e"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M44 93L60 104L52 114L38 98ZM76 93L60 104L68 114L82 98Z" fill="#ffffff" stroke="#b8bfd6" stroke-width="1.5"/>
+  <path d="M57 103h6l4 19H53Z" fill="#e63b24"/>
+  <path d="M40 58a20 26 0 1 0 40 0a20 26 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M39 55C34 34 46 24 60 24C75 24 86 34 81 55L76 47L71 49L67 46L62 49L57 46L52 49L47 46Z" fill="#2b1030"/>
+  <path d="M49 59a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 59a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 54q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+  <path d="M65 54q5 -4 9 0" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+  <path d="M60 61L57 69h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+  <path d="M55 77h10" fill="none" stroke="#2b1030" stroke-width="2.2"/>
+</svg>

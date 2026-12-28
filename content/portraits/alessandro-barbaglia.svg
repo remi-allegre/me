@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" stroke-linecap="round" stroke-linejoin="round">
+  <title>Alessandro Barbaglia</title>
+  <path d="M0 0h120v120H0Z" fill="#ffe08a"/>
+  <path d="M10 122C14 98 38 94 60 94C82 94 106 98 110 122Z" fill="#5b5f86"/>
+  <path d="M24 100V122M96 100V122M12 112H40M80 112H108" fill="none" stroke="#8c90b5" stroke-width="2"/>
+  <path d="M43 94L48 122H72L77 94Q60 108 43 94Z" fill="#ffffff"/>
+  <path d="M50 76h20v22q-10 8 -20 0Z" fill="#ffb79e"/>
+  <path d="M40 58a20 27 0 1 0 40 0a20 27 0 1 0 -40 0Z" fill="#ffb79e"/>
+  <path d="M40 62C39 82 50 92 60 92C70 92 81 82 80 62C78 71 74 74 69 72C63 70 57 70 51 72C46 74 42 71 40 62Z" fill="#4a2c2a"/>
+  <path d="M54 77q6 -2 12 0q-6 5 -12 0Z" fill="#e88f80"/>
+  <path d="M39 56C33 50 32 40 37 36C36 29 43 24 49 26C53 20 61 20 65 24C72 20 80 25 80 31C87 35 88 48 81 56C80 48 78 44 74 41C70 44 67 40 64 41C60 45 56 40 53 42C47 42 41 48 39 56Z" fill="#4a2c2a"/>
+  <path d="M44 34q3 -5 7 -1q2 4 -2 5M58 29q5 -4 8 1q0 4 -4 4M72 33q5 -1 5 4" fill="none" stroke="#7a5238" stroke-width="1.8"/>
+  <path d="M49 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M67 57a2 2 0 1 0 4 0a2 2 0 1 0 -4 0Z" fill="#2b1030"/>
+  <path d="M46 51q5 -4 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.4"/>
+  <path d="M65 51q5 -4 9 0" fill="none" stroke="#4a2c2a" stroke-width="2.4"/>
+  <path d="M60 58L57 68h5" fill="none" stroke="#2b1030" stroke-width="2"/>
+</svg>
