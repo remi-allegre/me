@@ -1,4 +1,4 @@
-# www.iamreal.fyi
+# iamreal.fyi
 
 My personal website: a static site built with [Eleventy](https://www.11ty.dev/). There is no database; all the content lives in `content/`.
 
@@ -38,6 +38,6 @@ npm run build  # writes _site/
 
 ## Publishing
 
-Every merge to `main` publishes the site to GitHub Pages at <https://remi-allegre.github.io/me/>, with `.github/workflows/publish.yml`. To publish again without a change, run the Publish workflow from the Actions tab.
+Every merge to `main` publishes the site to GitHub Pages at <https://iamreal.fyi/>, with `.github/workflows/publish.yml`. To publish again without a change, run the Publish workflow from the Actions tab.
 
 After setting or removing a custom domain in the Pages settings, run it once more, because the links depend on the address.
