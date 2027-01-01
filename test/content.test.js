@@ -45,8 +45,8 @@ test("describes races and computes the home page numbers", () => {
   assert.deepEqual(races.map((r) => r.longest), [true, false]);
   const facts = homeFacts(books, authors, races);
   assert.equal(
-    fill("{raceCount}, {firstRaceYear}, {shortestRace}-{longestRace}, {yearBookCount} in {lastBookYear}, {bookLanguages}", facts),
-    "2, 2014, 21.1-80, 1 in 2024, English and French",
+    fill("{raceCount}, {firstRaceYear}, {shortestRace}-{longestRace}, {yearBooks} in {lastBookYear}, {bookLanguages}", facts),
+    "2, 2014, 21.1-80, 1 book in 2024, English and French",
   );
   assert.throws(() => fill("{nope}", facts), /unknown name/);
 });
