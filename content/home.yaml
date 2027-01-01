@@ -27,7 +27,7 @@ running:
     - { label: See my races, url: /races/ }
 
 reading:
-  text: "{yearBookCount} books read in {lastBookYear}, {bookCount} since {firstBookYear}, in {bookLanguages}."
+  text: "{yearBooks} read in {lastBookYear}, {bookCount} since {firstBookYear}, in {bookLanguages}."
   links:
     - { label: See the shelf, url: /books/ }
     - { label: Meet the authors, url: /books/by-author/ }
